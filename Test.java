@@ -2,21 +2,22 @@ package tp3.ex4;
 
 public class Test{
     public static void main(String[] args) {
-        Peuple agartha = new Peuple();
+        Peuple atlantis = new Peuple();
 
-        Personne p1 = new Personne("bill", "Head");
-        Personne p2 = new Personne("kan", "ye");
-        Client c1 = new Client("floyd", "droid", 1001);
-        Client c2 = new Client("charlie", "kirkinator", 1002);
+        Personne p1 = new Personne("John", "Doe");
+        Personne p2 = new Personne("Jane", "Doe");
+        Client c1 = new Client("Lilian", "Alisson", 1001);
+        Client c2 = new Client("Rod", "Reggie", 1002);
 
-        // Ajout dans le pays
-        agartha.naissance(p1);
-        agartha.naissance(p2);
-        agartha.naissance(c1);
-        agartha.naissance(c2);
+        
+        atlantis.naissance(p1);
+        atlantis.naissance(p2);
+        atlantis.naissance(c1);
+        atlantis.naissance(c2);
 
-        // pays
+        // Printing
         System.out.println("exploration du pays:");
-        agartha.explorer();
+        atlantis.explorer();
     }
 }
+
